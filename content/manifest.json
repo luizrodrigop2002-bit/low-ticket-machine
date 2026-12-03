@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-03",
+  "version": "2026-12-03.2",
   "files": [
     {
       "name": "agents/emails-e-entrega.md",
@@ -54,7 +54,7 @@
     {
       "name": "agents/oraculo.md",
       "enc": "agents/oraculo.md.enc",
-      "sha256": "4d34813776ea9f939b48ddf3afa35a6c6c2a7caac95d4406f69b297b803e779c"
+      "sha256": "7d2d0de5641f273122a39234b923b960a114dfe4a7ccf96353a8ecb4246d876a"
     },
     {
       "name": "agents/revisor.md",
