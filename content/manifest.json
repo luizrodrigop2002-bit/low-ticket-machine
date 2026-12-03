@@ -1,6 +1,16 @@
 {
-  "version": "2026-12-03.2",
+  "version": "2026-12-03.3",
   "files": [
+    {
+      "name": "agents/coletor-de-brolls.md",
+      "enc": "agents/coletor-de-brolls.md.enc",
+      "sha256": "a5009a871b902a88266ff3e9bcf6d27f2bdea58da0253f83029c93949c72c4de"
+    },
+    {
+      "name": "agents/criativos-express.md",
+      "enc": "agents/criativos-express.md.enc",
+      "sha256": "450fbb1dcc90b3dee0e4ccf09ccb281bb93310a4cebab5cbfd058d341c609147"
+    },
     {
       "name": "agents/emails-e-entrega.md",
       "enc": "agents/emails-e-entrega.md.enc",
@@ -29,7 +39,7 @@
     {
       "name": "agents/ofertas-cadastro.md",
       "enc": "agents/ofertas-cadastro.md.enc",
-      "sha256": "f9d34a0d0a02468e3cfde15cc0523785001ee7b44c953a450f1633c6e02ca1dc"
+      "sha256": "ba40ca2ba26ee1fb26e8a5a5fc41bd4bab3c9d1e5ed8f2a75cbb5b6a31325941"
     },
     {
       "name": "agents/ofertas-e-paginas.md",
