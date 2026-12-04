@@ -1,85 +1,100 @@
 {
-  "version": "2026-12-03.3",
+  "version": "2026-12-04.1",
   "files": [
     {
       "name": "agents/coletor-de-brolls.md",
       "enc": "agents/coletor-de-brolls.md.enc",
-      "sha256": "a5009a871b902a88266ff3e9bcf6d27f2bdea58da0253f83029c93949c72c4de"
+      "sha256": "47fe52340bc966c6c0c6f9ba9a15881a6d75911b03df6141cd0bc421a5b1e4bc"
+    },
+    {
+      "name": "agents/copy-de-oferta.md",
+      "enc": "agents/copy-de-oferta.md.enc",
+      "sha256": "da6d9fc3a7f85bbf9292a7ca4912fef33196e0e90f202a30a75842188df5cadb"
     },
     {
       "name": "agents/criativos-express.md",
       "enc": "agents/criativos-express.md.enc",
-      "sha256": "450fbb1dcc90b3dee0e4ccf09ccb281bb93310a4cebab5cbfd058d341c609147"
+      "sha256": "ee6c1eaee78715cf7db77a6fa0c913983c18650f842bc16251f623fbae152d29"
     },
     {
       "name": "agents/emails-e-entrega.md",
       "enc": "agents/emails-e-entrega.md.enc",
-      "sha256": "e44071172c9429ed38f1d72ef9e26c60edddc6dc4a9bf8efda4ba19852f555c7"
+      "sha256": "a4c188afbd5874976cdb3860b6144bd5350ed508d35b95713c4f42e21d64c287"
     },
     {
       "name": "agents/emails-executor.md",
       "enc": "agents/emails-executor.md.enc",
-      "sha256": "6837a90cadde175826be955e678ef8b5793c23a32fd4395e3098ee2e08714809"
+      "sha256": "c856a355e14987c11cba19b2ef21fceeb0362b53f3fed89772b2a5b79a244692"
     },
     {
       "name": "agents/gestor-de-trafego.md",
       "enc": "agents/gestor-de-trafego.md.enc",
-      "sha256": "f56023a1cf89431f75c27700f9704ac484345e84d80501b146258aba298f5843"
+      "sha256": "0f0c179c21ad71761f512a1ef8acb7ca62fce56493527ad73f2d840d93bb8691"
+    },
+    {
+      "name": "agents/ltm-cofre.md",
+      "enc": "agents/ltm-cofre.md.enc",
+      "sha256": "cfcff36d11eae7dea485f4f87d3295d95172fd91f33f46611bd379118f58b4ae"
+    },
+    {
+      "name": "agents/ltm-comeco.md",
+      "enc": "agents/ltm-comeco.md.enc",
+      "sha256": "eca41cfaeb904765f4c9a23ba2c192d0719c211dbe87e090d349ed5a5e264c8d"
     },
     {
       "name": "agents/minerador-de-ofertas.md",
       "enc": "agents/minerador-de-ofertas.md.enc",
-      "sha256": "03313ac9533654fd8085b04f3e3fa72693486fb126474aad4384b9ef6a6cd3c5"
+      "sha256": "105596350268f5ea113d85af7264697fce58d30ef13737990afd59a130938dfd"
     },
     {
       "name": "agents/minerador-executor.md",
       "enc": "agents/minerador-executor.md.enc",
-      "sha256": "61be4db6b99881004b7ad48b99d57dcb0923187c6e6bca03db66c65e46226c2d"
+      "sha256": "325f93242f89d3b00f66681c5fae560546499dba44b56c82a1ad19066b001c10"
     },
     {
       "name": "agents/ofertas-cadastro.md",
       "enc": "agents/ofertas-cadastro.md.enc",
-      "sha256": "ba40ca2ba26ee1fb26e8a5a5fc41bd4bab3c9d1e5ed8f2a75cbb5b6a31325941"
+      "sha256": "29fe2e6226b6f135e4444317185c7bfc66b7bc3d8a9557adb4b79117b0a8888a"
     },
     {
       "name": "agents/ofertas-e-paginas.md",
       "enc": "agents/ofertas-e-paginas.md.enc",
-      "sha256": "b87a1a8eb4d588c52d127e63ff2e963a1fa033a4b5d9820b6ed9c1ff75ba49cf"
+      "sha256": "25372b7064218037e28788158576155848ea95852284c6e3f691de622f2a3ea3"
     },
     {
       "name": "agents/ofertas-executor.md",
       "enc": "agents/ofertas-executor.md.enc",
-      "sha256": "64459ed4579ef6fcf9d0ecb5b86f1c7a5042c00b8ab12bb55dcb7381868b7109"
+      "sha256": "560b150a75772e83abde1be255443b0d832975252d150afeb1719a6b56d716a1"
     },
     {
       "name": "agents/ofertas-imagens.md",
       "enc": "agents/ofertas-imagens.md.enc",
-      "sha256": "0d5d533a7bd4c27fa149ddd928059c250477f09ec51abdfc4b727290f8a6b51d"
+      "sha256": "5d0585b2d7ba538e7d475fbec5d431ec7f53d2cf4a852575b251d6d85d6a5987"
     },
     {
       "name": "agents/ofertas-montador.md",
       "enc": "agents/ofertas-montador.md.enc",
-      "sha256": "0332b8aef5666b1c27160e1d9531e83992c995eea34c4653a2e1759ef2816a4a"
+      "sha256": "247e3eed9200ba6df981bb02073bdf1a7d000c1cc0b8c19b3b3fc260f1d46e6c"
     },
     {
       "name": "agents/oraculo.md",
       "enc": "agents/oraculo.md.enc",
-      "sha256": "7d2d0de5641f273122a39234b923b960a114dfe4a7ccf96353a8ecb4246d876a"
+      "sha256": "3200ed10a07cf1192317de0e3411b23c71b568838d80dd09ce5f4e8d8dee6ae1"
     },
     {
       "name": "agents/revisor.md",
       "enc": "agents/revisor.md.enc",
-      "sha256": "3769f11876ae0e652504ccd836089181d590acca962a7008df99da72bac03cdd"
+      "sha256": "19ebcc27c8d50ac62e1e53cb87665243a1ac512a56e2f717be28d10426156586"
     },
     {
-      "name": "agents/suporte-zoe.md",
-      "enc": "agents/suporte-zoe.md.enc",
-      "sha256": "69246495a6430df93889f39beb691d47456d939b87aa59425a8696ccd8e48b35"
+      "name": "agents/suporte-cliente.md",
+      "enc": "agents/suporte-cliente.md.enc",
+      "sha256": "e5c92009fb7f525d7ced3bc95b1e995cce1791cb51ed6dbed93108ce6f5abdfc"
     },
     {
       "name": "agents/trafego-executor.md",
       "enc": "agents/trafego-executor.md.enc",
-      "sha256": "9c95068f5a37f1187b25e63ec746e1c65a5888f563309b3ea7ef5af2c2473a51"
+      "sha256": "014876972dc6bfb97bdd90967fd898cb737c1a386004cdaeba0f52c416eea658"
     }
   ]
 }
