@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-04.1",
+  "version": "2026-12-04.2",
   "files": [
     {
       "name": "agents/coletor-de-brolls.md",
@@ -39,7 +39,7 @@
     {
       "name": "agents/ltm-comeco.md",
       "enc": "agents/ltm-comeco.md.enc",
-      "sha256": "eca41cfaeb904765f4c9a23ba2c192d0719c211dbe87e090d349ed5a5e264c8d"
+      "sha256": "0df8b4fa38a516de507f3720ff2c828e965dc595e64f93f4be3aca19c5bc64ba"
     },
     {
       "name": "agents/minerador-de-ofertas.md",
